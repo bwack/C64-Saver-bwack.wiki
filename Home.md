@@ -6,7 +6,7 @@ There are going to be times when the parts available or accessible aren't exactl
 
 ####  Through Hole 2.6: Q2 MOSFET
 
-The most important specification for the Q2 MOSFET is the power drop when under load, found on datasheets as `Rds` as the resistance at a voltage and current. Compare the Rds for the suitable parts to your own to estimate whether it may work or not, and if does, let us know in the discussion forum and we'll get some measurements and add them here!
+The most important specification for the Q2 MOSFET is the power drop when under load, found on datasheets as `Rds` as the resistance at a voltage and current. Compare the `Rds` for the suitable parts to your own to estimate whether it may work or not, and if it does, let us know in the discussion forum and we'll get some measurements and add them here!
 
 **_`WARNING`: The BOM for 2.6 specified a IRFR5305 but we've now found this to be unacceptable due to the power drop._**
 
@@ -16,7 +16,11 @@ The most important specification for the Q2 MOSFET is the power drop when under 
 | TJ40S04M3L  | 11 mV | YES |
 | SQD50P03    | 8 mV | YES |
 | IPD042P03L3GATMA1    | 4 mV | YES |
-| IPD068P03L3G | 11 mV | YES | 
+| IPD068P03L3G | 7 mV | YES | 
+
+`_Note:_ Measurements were taken from the Pin 1 of J2 to the 5V out on Q2.`
+
+Interestingly, Pin 1 to 5V in (via a screw terminal introduces a 3 mV drop all on it's own under 1A of draw, so it goes to show just how good the devices above work! 👍  
 
 ### How To Use the Kessler Column
 
