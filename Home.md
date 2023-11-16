@@ -18,7 +18,7 @@ The most important specification for the Q2 MOSFET is the power drop when under 
 | IPD042P03L3GATMA1    | 4 mV | YES |
 | IPD068P03L3G | 7 mV | YES | 
 
-`_Note:_ Measurements were taken from the Pin 1 of J2 to the 5V out on Q2.`
+**_`Note:`_ Measurements were taken from the Pin 1 of J2 to the 5V out on Q2._**
 
 Interestingly, Pin 1 to 5V in (via a screw terminal introduces a 3 mV drop all on it's own under 1A of draw, so it goes to show just how good the devices above work! 👍  
 
