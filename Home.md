@@ -16,7 +16,8 @@ The most important specification for the Q2 MOSFET is the power drop when under 
 | TJ40S04M3L  | 11 mV | YES |
 | SQD50P03    | 8 mV | YES |
 | IPD042P03L3GATMA1    | 4 mV | YES |
-| IPD068P03L3G | 7 mV | YES | 
+| IPD068P03L3G (Infineon) | 7 mV | YES | 
+| IPD068P03L3G UMW (Youtai Semiconductor) | 7 mV | YES | 
 
 **_`Note`: Measurements were taken from Pin 1 of J2 to the 5V out on Q2._**
 
